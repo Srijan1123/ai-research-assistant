@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+!.env.example
+.venv/
+venv/
+venv313/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.gitignore
+.dockerignore
+outputs/
+*.pdf
